@@ -47,3 +47,6 @@ logs/
 # Artifacts
 tmp/
 .tmp/
+
+# Generated synthetic data
+data/generated/
