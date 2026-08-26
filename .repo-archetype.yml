@@ -1,0 +1,10 @@
+# Repo archetype declaration. Read by automation/repo-audit/.
+# Declared, not detected: the repo says what it is, the audit never guesses.
+#
+# Verified before declaring: src/ and tests/ exist, no loose *.py at the root.
+# The sql/ and data/ directories at the root are content, not package code, so
+# they do not conflict with the python-service layout rules.
+archetype: python-service
+ecosystem: python
+
+exceptions: []
